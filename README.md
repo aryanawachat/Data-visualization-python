@@ -22,7 +22,7 @@ This project demonstrates data visualization techniques using Python libraries s
 - Plotly
 
 ## Project Files
-- DV0101EN-Final-Assign-Part1.ipynb
+- Data Visualization.ipynb
 
 ## Author
 Aryan Awachat
